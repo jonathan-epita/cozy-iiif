@@ -22,6 +22,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "vite build && tsc --emitDeclarationOnly",
+    "postinstall": "npm run build",
     "test": "vitest"
   },
   "exports": {
